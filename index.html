@@ -3,15 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IngevoLevel: Block Puzzle</title>
-<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;line-height:1.55;color:#222;text-align:center}img{width:128px;height:128px;border-radius:24px}a{color:#0a58ca}</style>
+<title>IngevoLevel Games · Block Puzzle</title>
+<meta name="description" content="IngevoLevel Games: apps to learn and play with ingenuity. Block Puzzle, an endless block puzzle for Android.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/Inter-Regular.woff2) format('woff2')}
+@font-face{font-family:'IngevoLevel Sans';font-weight:700;font-display:swap;src:url(fonts/ingevolevel-sans-bold.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/Inter-SemiBold.woff2) format('woff2')}
+:root{--petrol:#0F3D5E;--yellow:#FFC23C;--amber:#E39A00;--grey:#C9D3DC;--light:#F4F5F7;--ink:#14202B}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.4 Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--petrol)}
+header{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;max-width:960px;margin:0 auto;padding:32px 24px}
+header img{width:300px;max-width:80vw;height:auto;display:block}
+.hero{background:#0B2A40;color:#fff}
+.hero .in{max-width:960px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.hero img{width:128px;height:128px;border-radius:28px;display:block;box-shadow:0 0 0 2px #ffffff40}
+.hero h1{margin:0 0 6px;font:700 44px/1.1 'IngevoLevel Sans',Inter,Arial,sans-serif}
+.hero .bar{width:56px;height:5px;border-radius:3px;background:var(--yellow);margin:12px 0 16px}
+.hero p{margin:0 0 8px;max-width:560px}
+.hero .soon{display:inline-block;margin-top:12px;padding:10px 18px;border-radius:12px;background:var(--yellow);color:var(--ink);font-weight:600}
+main{max-width:960px;margin:0 auto;padding:40px 24px}
+main h2{font:700 24px/1.2 'IngevoLevel Sans',Inter,Arial,sans-serif;color:var(--petrol);margin:0 0 12px}
+main ul{margin:0 0 24px;padding-left:20px;line-height:1.6}
+.shot{width:100%;max-width:640px;border-radius:16px;display:block;margin:8px 0 24px}
+footer{background:var(--light);color:#4a5866;font-size:14px}
+footer .in{max-width:960px;margin:0 auto;padding:24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:560px){.hero .in{grid-template-columns:1fr}.hero h1{font-size:32px}}
+</style>
 </head>
 <body>
-<img src="icon.png" alt="IngevoLevel icon">
-<h1>IngevoLevel: Block Puzzle</h1>
-<p>An endless journey through history, space and nature, one block at a time.</p>
-<p>Un viaje infinito por la historia, el espacio y la naturaleza, bloque a bloque.</p>
-<p><a href="privacy/">Privacy Policy / Política de privacidad</a></p>
-<p>Contact / Contacto: <a href="mailto:ingevolevel.studio@gmail.com">ingevolevel.studio@gmail.com</a></p>
+<header><img src="logo.svg" alt="IngevoLevel Games"></header>
+<section class="hero"><div class="in">
+  <img src="icon.png" alt="Block Puzzle icon">
+  <div>
+    <h1>Block Puzzle</h1>
+    <div class="bar"></div>
+    <p>An endless journey through history, space and nature, one block at a time.</p>
+    <p lang="es">Un viaje infinito por la historia, el espacio y la naturaleza, bloque a bloque.</p>
+    <span class="soon">Coming soon to Google Play · Próximamente en Google Play</span>
+  </div>
+</div></section>
+<main>
+  <img class="shot" src="block-puzzle.png" alt="Block Puzzle by IngevoLevel Games">
+  <h2>Block Puzzle</h2>
+  <ul>
+    <li>Endless stages that get harder little by little, with boss stages and medals.</li>
+    <li>Daily challenge and Endless mode. Plays offline. 16 languages.</li>
+    <li>Free, with optional ads.</li>
+  </ul>
+  <p><a href="privacy/">Privacy Policy / Política de privacidad</a></p>
+</main>
+<footer><div class="in">
+  <span>© 2026 IngevoLevel™ Games · Apps to learn and play with ingenuity</span>
+  <span>Contact / Contacto: <a href="mailto:ingevolevel.studio@gmail.com">ingevolevel.studio@gmail.com</a></span>
+</div></footer>
 </body>
 </html>
